@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/projeto2.css">
+</head>
+<style>
+ body {
+    background-image: url('imagens/fundopets.jpg'); /* caminho da imagem */
+    background-size: cover;       /* cobre toda a tela */
+    background-position: center;  /* centraliza a imagem */
+    background-repeat: no-repeat; /* não repete */
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;  /* centraliza horizontalmente */
+    align-items: center;      /* centraliza verticalmente */
+    font-family: Arial, sans-serif;
+  }
+</style>
+<body>
+    <div id="loginContainer">
+    <h2>Cadastre-se com Agente</h2>
+    <form>
+     <label for="Nome">Nome de Usuário:</label>
+     <input type="text" id="Nome" name="Nome" required><br><br>
+
+     <label for="email">Email:</label><br>
+     <input type="email" id="email" name="email" required><br><br>
+
+     <label for="senha">Senha:</label><br>
+     <input type="password" id="senha" name="senha" required><br><br>
+
+     <button class="botão" type="submit">Cadastrar</button>
+    </form>
+    </div>
+    <script>
+        document.getElementById('loginContainer').addEventListener('submit', function(event) {
+            event.preventDefault(); 
+              alert('Cadastro realizado com sucesso!');
+        });
+    </script>
+</body>
+</html>
